@@ -10,3 +10,5 @@ WearState, a sneaker-first wardrobe app, is in the works.
 
 The same agents keep the sites updated, track restocks and raffles from trusted retailers, and draft social posts for my review.
 
+- 🎨 [Design resources](DESIGN-RESOURCES.md)
+
