@@ -50,3 +50,17 @@ Sizes below come from official X and Instagram help pages (checked Dec 6, 2026).
 | [Excalidraw](https://excalidraw.com) | A free, open-source whiteboard for simple diagrams and sketches. | Sketch page wireframes, post layouts or guide structure before building the real graphic. | Dec 6, 2026, Hype research |
 | [Photopea](https://www.photopea.com) | A free, browser-based photo editor that opens Photoshop files and everyday image formats. | Crop and enhance photos, edit mockup PSDs, and export social graphics without installing Photoshop. | Dec 6, 2026, Hype research |
 | [Adobe Firefly background remover](https://www.adobe.com/products/firefly/features/remove-background.html) | Adobe's official free tool for removing a photo background and downloading a transparent PNG. | Cut sneakers or product shots off busy backgrounds before placing them on a graphic or page. | Dec 6, 2026, Hype research |
+
+## AI motion and video repos
+
+From [@stopslopai's post](https://x.com/stopslopai/status/2132502133333242105) (Dec 14, 2026), which pitched these as repos to feed a coding agent for motion graphics. The post says 20 repos but only links these 7. Reference only; nothing here is installed or used yet.
+
+| Resource | What it is | How we'd use it | Found |
+| --- | --- | --- | --- |
+| [flohoeller/affectui](https://github.com/flohoeller/affectui) | A public repo listed first in the post. | Look through it before any motion or UI animation work. | Dec 14, 2026, X post |
+| [openai/codex](https://github.com/openai/codex) | OpenAI's open-source coding agent. | The agent the post's skills and plugins are built for. | Dec 14, 2026, X post |
+| [openai/plugins](https://github.com/openai/plugins) | OpenAI's plugin collection for Codex. | Browse for plugins that help with video and graphics. | Dec 14, 2026, X post |
+| [imagegen skill](https://github.com/openai/skills/tree/main/skills/.system/imagegen) | An image generation skill in OpenAI's skills repo. | Reference for agent-made graphics (keep Nick's own photos unedited by AI). | Dec 14, 2026, X post |
+| [hatch-pet skill](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) | A curated skill in OpenAI's skills repo. | Reference only. | Dec 14, 2026, X post |
+| [Remotion plugin](https://github.com/openai/plugins/tree/main/plugins/remotion) | A plugin for Remotion, which makes videos from code. | Animated post intros, stat reveals or drop countdown clips. | Dec 14, 2026, X post |
+| [HyperFrames plugin](https://github.com/openai/plugins/tree/main/plugins/hyperframes) | A plugin for HyperFrames video and motion work. | Another route for short animated social clips. | Dec 14, 2026, X post |
